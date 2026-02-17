@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/pic">
+        <file>cat1.png</file>
+        <file>cat2.png</file>
+        <file>cat3.png</file>
+        <file>cat4.png</file>
+        <file>leftcat.png</file>
+        <file>rightcat.png</file>
+    </qresource>
+    <qresource prefix="/icon">
+        <file>cat_project.ico</file>
+    </qresource>
+</RCC>
